@@ -104,4 +104,4 @@ Audit & Memory Engineering (592.60 MB -> 194.56 MB, -67.17%)
 * **Program:** Master of Business Administration (Data Science), Amity University Online
 * **Mentor / Guide:** Mr. Vikas Kumar (Adhiita Consultancy Services / Qollabb)
 * **LinkedIn:** [Aryan Singh](https://www.linkedin.com/in/aryancodex2000/)
-* **Kaggle:** [Aryan Singh]([https://www.kaggle.com/your-handle](https://www.kaggle.com/aryansingh2000)) [cite: 23, 24]
+* **Kaggle:** [Aryan Singh](https://www.kaggle.com/aryansingh2000)
