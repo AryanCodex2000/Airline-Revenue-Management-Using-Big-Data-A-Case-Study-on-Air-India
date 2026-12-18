@@ -12,15 +12,15 @@
 
 </div>
 
-> **Academic Project Submission:** MBA (Data Science), Amity University Online — aligned with the **Qollabb / Adhiita Consultancy Services** industry charter under mentor **Mr. Vikas Kumar**.
+> **Academic Project Submission:** MBA (Data Science), Amity University Online — aligned with the **Qollabb / Adhiita Consultancy Services** industry charter under mentor **Mr. Vikas Kumar**[cite: 23, 24].
 
 ---
 
 ## Executive Overview
 
-Commercial aviation operates with fixed seat capacity, perishable inventory, and rapid price-elasticity shifts. This repository documents a reproducible Big Data and machine learning study on **Air India's international revenue management**, built on a **1,000,000-row synthetic booking dataset** (January 1 – October 27, 2026) across six flagship corridors and four cabin tiers.
+Commercial aviation operates with fixed seat capacity, perishable inventory, and rapid price-elasticity shifts. This repository documents a reproducible Big Data and machine learning study on **Air India's international revenue management**, built on a **1,000,000-row synthetic booking dataset** (January 1 – October 27, 2026) across six flagship corridors and four cabin tiers[cite: 23, 29, 30, 44, 45].
 
-Across the 300-day horizon, dynamic pricing (`1.20x` within 30 days, `1.45x` within 7 days, and a `+12%` weekend uplift) paired with ancillary add-ons generated **₹4,415.95 Crores** in gross passenger revenue (**+20.22%** mean uplift over static baselines; **50.84%** High Yield Profit share).
+Across the 300-day horizon, dynamic pricing (`1.20x` within 30 days, `1.45x` within 7 days, and a `+12%` weekend uplift) paired with ancillary add-ons generated **₹4,415.95 Crores** in gross passenger revenue (**+20.22%** mean uplift over static baselines; **50.84%** High Yield Profit share)[cite: 44, 50, 53, 56, 58].
 
 ---
 
@@ -42,13 +42,13 @@ Across the 300-day horizon, dynamic pricing (`1.20x` within 30 days, `1.45x` wit
 * **Flagship Routes (6):** `AI-101 (DEL-JFK)`, `AI-302 (BOM-LHR)`, `AI-504 (BLR-SIN)`, `AI-865 (DEL-DXB)`, `AI-671 (CCU-BKK)`, `AI-202 (HYD-LHR)`
 * **Cabin Tiers (4):** Economy, Premium Economy, Business, First Class
 * **Ancillary Catalog:** Extra Baggage, Seat Selection, In-Flight Meal & Lounge, Complete Bundle, and None
-* **Distribution Channels:** Air India Website, Mobile App, OTAs (MakeMyTrip/Yatra), Corporate Travel Partners, and Travel Agents
+* **Distribution Channels:** Air India Website, Mobile App, OTAs (MakeMyTrip/Yatra), Corporate Travel Partners, and Travel Agents[cite: 44, 45, 52, 53, 55]
 
 ---
 
 ## Machine Learning & Deep Learning Benchmark
 
-Evaluated on a leak-free **200,000-row sample** (`160,000` train / `40,000` test, `32` pre-booking features; post-purchase revenue/gain columns strictly excluded):
+Evaluated on a leak-free **200,000-row sample** (`160,000` train / `40,000` test, `32` pre-booking features; post-purchase revenue/gain columns strictly excluded)[cite: 47, 48]:
 
 | Rank | Model Architecture | MAE (INR) | RMSE (INR) | R² Score | Notes |
 | :---: | :--- | :---: | :---: | :---: | :--- |
@@ -94,7 +94,7 @@ Audit & Memory Engineering (592.60 MB -> 194.56 MB, -67.17%)
 2. **Continuous Dynamic Pricing:** Smooth out hard 30-day/7-day cliffs using live seat availability and demand signals.
 3. **Ancillary Merchandising:** Target the **39.99%** opt-out segment with route-aware baggage and bundle offers.
 4. **Loyalty Conversion:** Convert the **54.95%** Non-Member base via one-click post-booking enrollment.
-5. **Direct Channel Shift:** Grow Website & Mobile App share (currently **65.03%**) to reduce OTA commission drag.
+5. **Direct Channel Shift:** Grow Website & Mobile App share (currently **65.03%**) to reduce OTA commission drag[cite: 52, 75, 76, 77].
 
 ---
 
@@ -103,6 +103,5 @@ Audit & Memory Engineering (592.60 MB -> 194.56 MB, -67.17%)
 * **Author:** Aryan Singh (`A9920125001675(el)`)
 * **Program:** Master of Business Administration (Data Science), Amity University Online
 * **Mentor / Guide:** Mr. Vikas Kumar (Adhiita Consultancy Services / Qollabb)
-```
-
-Commit that into `README.md` and your GitHub repo header will match the project cleanly—just make sure your `.ipynb` and report PDF match the exact **Table 4.5** MLP figures (`MAE ₹8,491.11`, `R² = 0.9236`) if you update the notebook before final grading[cite: 23, 24, 44, 45, 47, 48, 52, 53, 55, 65, 69, 75, 76, 77, 90, 91].
+* **LinkedIn:** [Aryan Singh](https://www.linkedin.com/in/aryancodex2000/)
+* **Kaggle:** [Aryan Singh]([https://www.kaggle.com/your-handle](https://www.kaggle.com/aryansingh2000)) [cite: 23, 24]
